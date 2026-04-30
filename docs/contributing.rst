@@ -18,7 +18,8 @@ changes, rebuild the static assets, and rebuild the Sphinx demo documentation.
 
 .. note::
     The installation of Node is outside the scope of this documentation. You
-    will need Node version 10+ in order to make changes to this theme.
+    must use a Node version compatible with ``node-sass@4`` (Node ``14.x`` is
+    currently known to work in our development container).
 
 Set up your environment
 -----------------------
@@ -37,6 +38,12 @@ Set up your environment
 
 Making changes
 --------------
+
+.. tip::
+    If ``npm run build`` fails with ``node-sass`` or ``node-gyp`` errors, check
+    your active Node version first. This repository includes a ``.nvmrc`` file
+    pinned to ``14.21.3`` so ``nvm use`` selects a compatible runtime.
+
 
 Changes to the theme can be compiled and tested with Webpack_:
 
